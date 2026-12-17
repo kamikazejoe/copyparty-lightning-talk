@@ -218,7 +218,7 @@ copyparty --qr \
 
 ---
 
-[Your Name] <[you@example.com]>
+Kamikaze Joe
 
 ![](static/qrcode.png)
 
